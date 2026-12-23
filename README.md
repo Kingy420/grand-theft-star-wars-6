@@ -6,7 +6,7 @@
 
 THIS IS THE ADD-ON VERSION. NOTHING IS REPLACED: 7 FULLY ADD-ON LIGHTSABERS WITH THEIR OWN NAMES/MODELS/ICONS/ID'S. LOOKING FOR THE OLD REPLACE VERSION? IT'S STILL ON [MY MOD PROFILE](https://gta6-mods.fr/en/profile/Kingy420/).
 
-**Grand Theft Star Wars 6: bring the Force to the city.**
+**Grand Theft Star Wars 6: bring the Force to Vice City.**
 
 Version 2 turns every lightsaber into a true add-on weapon. Your bats and police baton are back to normal, and each saber is a brand new weapon with its own name, model and weapon-wheel icon. Grab a saber, pull people and cars through the air, choke them, launch them, and throw your saber at their heads.
 
