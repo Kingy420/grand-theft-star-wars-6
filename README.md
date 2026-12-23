@@ -1,16 +1,16 @@
 # Grand Theft Star Wars 6 v2 (Add-On Weapons)
 
-**[⬇️ Download GrandTheftStarWars6-v2.0.0.zip](https://github.com/Kingy420/grand-theft-star-wars-6/releases/latest)** · Version 2.0.0 · [gta6-mods.fr page](https://gta6-mods.fr/en/grand-theft-star-wars-6/) · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download GrandTheftStarWars6-v2.0.0.zip](https://github.com/Kingy420/grand-theft-star-wars-6/releases/latest)** · Version 2.0.0 · [Mod page](https://gta6-mods.fr/en/grand-theft-star-wars-6/) · [YouTube](https://www.youtube.com/@officialkingyy)
 
 ![Grand Theft Star Wars 6 v2 (Add-On Weapons)](screenshots/01.webp)
 
-THIS IS THE ADD-ON VERSION. NOTHING IS REPLACED: 7 FULLY ADD-ON LIGHTSABERS WITH THEIR OWN NAMES/MODELS/ICONS/ID'S. LOOKING FOR THE OLD REPLACE VERSION? IT'S STILL ON [MY GTA6-MODS.FR PROFILE](https://gta6-mods.fr/en/profile/Kingy420/).
+THIS IS THE ADD-ON VERSION. NOTHING IS REPLACED: 7 FULLY ADD-ON LIGHTSABERS WITH THEIR OWN NAMES/MODELS/ICONS/ID'S. LOOKING FOR THE OLD REPLACE VERSION? IT'S STILL ON [MY MOD PROFILE](https://gta6-mods.fr/en/profile/Kingy420/).
 
-**Grand Theft Star Wars 6: bring the Force to Vice City.**
+**Grand Theft Star Wars 6: bring the Force to the city.**
 
 Version 2 turns every lightsaber into a true add-on weapon. Your bats and police baton are back to normal, and each saber is a brand new weapon with its own name, model and weapon-wheel icon. Grab a saber, pull people and cars through the air, choke them, launch them, and throw your saber at their heads.
 
-⚠️ This mod is designed to work on a NON-OFFICIAL port of GTA VI on PC. It may be unstable or not work properly.
+⚠️ This mod is designed to work on a NON-OFFICIAL PC port. It may be unstable or not work properly.
 
 **Force Powers**
 - **Force Pull:** grab people, animals, cars and objects up to 10 m away and hold them in front of you.
@@ -59,7 +59,7 @@ The F3 menu lets you turn every power on or off, tune the saber, give yourself a
 
 ## Requirements
 
-GTA VI PC (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA, and about 0.6 GB free disk space.
+The PC port (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA, and about 0.6 GB free disk space.
 
 **No game files are included.** The installer builds the weapons from your own copy of the game.
 
@@ -116,4 +116,4 @@ SHA-256: 6e793a20f4cda9c1bfafbb6500fad14839ec4c4e06b5e318d6f74f7ff62baf01
 
 ---
 
-This is a fan-made mod. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game files are included. AI was partly used to make this mod.
+This is a fan-made mod. It is not affiliated with or endorsed by the game's developer or publisher. No game files are included. AI was partly used to make this mod.
