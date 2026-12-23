@@ -86,33 +86,33 @@ SHA-256: 6e793a20f4cda9c1bfafbb6500fad14839ec4c4e06b5e318d6f74f7ff62baf01
 
 ## Screenshots
 
-![Screenshot 2](screenshots/02.webp)
+![Force Pull](screenshots/02.webp)
 
-![Screenshot 3](screenshots/03.webp)
+![Force Control](screenshots/03.webp)
 
-![Screenshot 4](screenshots/04.webp)
+![Force Launch](screenshots/04.webp)
 
-![Screenshot 5](screenshots/05.webp)
+![Force Choke](screenshots/05.webp)
 
-![Screenshot 6](screenshots/06.webp)
+![Terrified people](screenshots/06.webp)
 
-![Screenshot 7](screenshots/07.webp)
+![Saber Throw](screenshots/07.webp)
 
-![Screenshot 8](screenshots/08.webp)
+![Nothing is safe](screenshots/08.webp)
 
-![Screenshot 9](screenshots/09.webp)
+![Seven lightsabers](screenshots/09.webp)
 
-![Screenshot 10](screenshots/10.webp)
+![Own name, own model, own icon](screenshots/10.webp)
 
-![Screenshot 11](screenshots/11.webp)
+![True add-on weapons](screenshots/11.webp)
 
-![Screenshot 12](screenshots/12.webp)
+![Nothing gets replaced](screenshots/12.webp)
 
-![Screenshot 13](screenshots/13.webp)
+![The F3 menu](screenshots/13.webp)
 
-![Screenshot 14](screenshots/14.webp)
+![Installs in under a minute](screenshots/14.webp)
 
-![Screenshot 15](screenshots/15.webp)
+![Which colour are you choosing?](screenshots/15.webp)
 
 ---
 
