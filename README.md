@@ -1,6 +1,6 @@
 # Grand Theft Star Wars 6 v2 (Add-On Weapons)
 
-**[⬇️ Download GrandTheftStarWars6-v2.0.0.zip](https://github.com/Kingy420/grand-theft-star-wars-6/releases/latest)** · Version 2.0.0 · [Mod page](https://gta6-mods.fr/en/grand-theft-star-wars-6/) · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download GrandTheftStarWars6-v2.1.0.zip](https://github.com/Kingy420/grand-theft-star-wars-6/releases/latest)** · Version 2.1.0 · [Mod page](https://gta6-mods.fr/en/grand-theft-star-wars-6/) · [YouTube](https://www.youtube.com/@officialkingyy)
 
 ![Grand Theft Star Wars 6 v2 (Add-On Weapons)](screenshots/01.webp)
 
@@ -34,6 +34,12 @@ What they do:
 - **Head pops:** saber hits pop heads off. Thrown sabers pop heads every time.
 - **Car carnage:** hits rip off doors, hood and trunk and smash windows. Keep hitting and the engine smokes, then burns. A thrown saber blows the car up.
 - **Full sound support:** ignition, retract, hum, swings, clashes and throw. No sounds are included: put your own .wav files in mods\\ForceSaber\sounds (the file names are in the README.txt there).
+
+**What's new in v2.1.0**
+- New settings window with its own look, for mouse and keyboard or controller. It replaces the old text menu.
+- Mouse buttons can be used as keys.
+- Esc and Backspace close the window without opening the pause menu.
+- Updating: close the game and run the new install.bat over the old version. Your settings and sounds stay.
 
 **What's new in v2**
 - True add-on weapons: own names, models and icons. Nothing replaced.
@@ -69,7 +75,7 @@ The PC port (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (http
    - Copy your sound files out of mods\\ForceSaber\sounds before you do: the v1 uninstaller deletes that folder.
    - The v2 installer checks for v1 and tells you if it's still there.
 3. Close the game.
-4. Extract GrandTheftStarWars6-v2.0.0.zip to a normal folder (Desktop or Downloads). Don't run it from inside the zip.
+4. Extract GrandTheftStarWars6-v2.1.0.zip to a normal folder (Desktop or Downloads). Don't run it from inside the zip.
 5. Double-click install.bat.
    - It finds your game and mods folders (or asks you) and installs in under a minute.
    - If anything goes wrong it undoes everything and tells you what to do.
@@ -82,7 +88,7 @@ Works standalone or alongside **Glowing Katanas**. Both are also in **Kingyy's A
 
 Kingy420. YouTube: https://www.youtube.com/@officialkingyy
 
-SHA-256: 6e793a20f4cda9c1bfafbb6500fad14839ec4c4e06b5e318d6f74f7ff62baf01
+SHA-256: 857b87e5c3323877f6827af9369136ff57a39a8fae8fb573f53c8ec4e03b3fef
 
 ## Screenshots
 
